@@ -2623,12 +2623,10 @@ typedef struct
   *            @arg @ref RCC_IT_PLL1RDY         PLL1 ready interrupt
   *            @arg @ref RCC_IT_CSS             HSE32 Clock Security System Interrupt
   *            @arg @ref RCC_IT_LSI2RDY         LSI2 ready interrupt(*)
-#if defined(RCC_CCIPR2_ASSEL)
   *            @arg @ref RCC_IT_CAPTURE_ERROR   Capture Error Interrupt flag(*)
   *            @arg @ref RCC_IT_COMPARER        Comparer Interrupt flag(*)
   *            @arg @ref RCC_IT_CAPTURE_TRIGGER Capture Trigger Interrupt flag(*)
-#endif
-  * (*) Feature not available on all devices of the family
+  * @note (*) Feature not available on all devices of the family
   * @retval None
   */
 #if defined(RCC_CCIPR2_ASSEL)
@@ -2651,12 +2649,10 @@ typedef struct
   *            @arg @ref RCC_IT_PLL1RDY         PLL1 ready interrupt
   *            @arg @ref RCC_IT_CSS             HSE32 Clock Security System Interrupt
   *            @arg @ref RCC_IT_LSI2RDY         LSI2 ready interrupt(*)
-#if defined(RCC_CCIPR2_ASSEL)
   *            @arg @ref RCC_IT_CAPTURE_ERROR   Capture Error Interrupt flag(*)
   *            @arg @ref RCC_IT_COMPARER        Comparer Interrupt flag(*)
   *            @arg @ref RCC_IT_CAPTURE_TRIGGER Capture Trigger Interrupt flag(*)
-#endif
-  * (*) Feature not available on all devices of the family
+  * @note (*) Feature not available on all devices of the family
   * @retval None
   */
 #if defined(RCC_CCIPR2_ASSEL)
@@ -2679,12 +2675,10 @@ typedef struct
   *            @arg @ref RCC_IT_PLL1RDY         PLL1 ready interrupt
   *            @arg @ref RCC_IT_CSS             HSE32 Clock Security System Interrupt
   *            @arg @ref RCC_IT_LSI2RDY         LSI2 ready interrupt(*)
-#if defined(RCC_CCIPR2_ASSEL)
   *            @arg @ref RCC_IT_CAPTURE_ERROR   Capture Error Interrupt flag(*)
   *            @arg @ref RCC_IT_COMPARER        Comparer Interrupt flag(*)
   *            @arg @ref RCC_IT_CAPTURE_TRIGGER Capture Trigger Interrupt flag(*)
-#endif
-  * (*) Feature not available on all devices of the family
+  * @note (*) Feature not available on all devices of the family
   * @retval None
   */
 #if defined(RCC_CCIPR2_ASSEL)
@@ -2705,12 +2699,10 @@ typedef struct
   *            @arg @ref RCC_IT_PLL1RDY         PLL1 ready interrupt
   *            @arg @ref RCC_IT_CSS             HSE32 Clock Security System Interrupt
   *            @arg @ref RCC_IT_LSI2RDY         LSI2 ready interrupt(*)
-#if defined(RCC_CCIPR2_ASSEL)
   *            @arg @ref RCC_IT_CAPTURE_ERROR   Capture Error Interrupt flag(*)
   *            @arg @ref RCC_IT_COMPARER        Comparer Interrupt flag(*)
   *            @arg @ref RCC_IT_CAPTURE_TRIGGER Capture Trigger Interrupt flag(*)
-#endif
-  * (*) Feature not available on all devices of the family
+  * @note (*) Feature not available on all devices of the family
   * @retval The new state of __INTERRUPT__ (TRUE or FALSE).
   */
 #if defined(RCC_CCIPR2_ASSEL)
